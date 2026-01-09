@@ -1,0 +1,45 @@
+
+.stripe-form {
+    margin-top: 20px;
+}
+
+.card-element-container {
+    padding: 20px;
+    border: 2px solid var(--border);
+    border-radius: var(--radius-md);
+    background: var(--bg-main);
+    margin-bottom: 24px;
+}
+
+.card-element-container label {
+    display: block;
+    margin-bottom: 12px;
+    font-weight: 700;
+    font-size: 14px;
+    color: var(--text-main);
+}
+
+.stripe-actions {
+    display: flex;
+    gap: 12px;
+    justify-content: flex-end;
+}
+
+.stripe-cancel-btn {
+    background: #edf2f7;
+    color: #4a5568;
+    border: none;
+    padding: 12px 24px;
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.stripe-cancel-btn:hover {
+    background: #e2e8f0;
+}
+
+.stripe-pay-btn {
+    padding: 12px 28px;
+}

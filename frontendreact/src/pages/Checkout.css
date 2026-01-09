@@ -1,0 +1,436 @@
+/* === MAJESTIC CHECKOUT PAGE - ULTIMATE THEME === */
+:root {
+    --majestic-grad: linear-gradient(135deg, #00b894 0%, #00cec9 100%);
+    --majestic-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.1);
+}
+
+.checkout-page {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 80px 24px;
+    background: #f1f5f9;
+    min-height: 100vh;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.section-header {
+    text-align: left;
+    margin-bottom: 60px;
+    border-left: 6px solid var(--primary);
+    padding-left: 24px;
+}
+
+.section-header h1 {
+    font-size: 3.5rem;
+    font-weight: 900;
+    color: #1a202c;
+    letter-spacing: -0.04em;
+    margin-bottom: 8px;
+    line-height: 1;
+}
+
+.section-header p {
+    color: #718096;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.checkout-container {
+    display: grid;
+    grid-template-columns: 1fr 450px;
+    gap: 60px;
+    align-items: flex-start;
+}
+
+/* === MAJESTIC GLASS CARDS === */
+.glass-card {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 24px;
+    box-shadow: var(--majestic-shadow);
+    overflow: hidden;
+}
+
+/* === FORMS & INPUTS === */
+.shipping-form {
+    padding: 50px;
+    transition: transform 0.3s ease;
+}
+
+.shipping-form h3 {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #2d3748;
+    margin-bottom: 40px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.shipping-form h3::before {
+    content: '';
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    background: var(--primary);
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.input-group.full {
+    grid-column: 1 / -1;
+}
+
+.input-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 12px;
+    color: #a0aec0;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 18px 24px;
+    border: 2px solid #edf2f7;
+    border-radius: 16px;
+    background: #f7fafc;
+    font-size: 16px;
+    color: #2d3748;
+    font-weight: 500;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.input-group input:focus {
+    background: white;
+    border-color: var(--primary);
+    box-shadow: 0 10px 20px -5px rgba(0, 184, 148, 0.15);
+    transform: translateY(-2px);
+    outline: none;
+}
+
+/* === PREMIUM PAYMENT GRID === */
+.payment-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin: 40px 0;
+}
+
+.payment-option {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 24px 30px;
+    gap: 20px;
+    background: white;
+    border: 2px solid transparent;
+    border-radius: 24px;
+    cursor: pointer;
+    transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+}
+
+.payment-option:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.1);
+    border-color: #e2e8f0;
+}
+
+.payment-option.active {
+    background: white;
+    border-color: var(--primary);
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px -10px rgba(0, 184, 148, 0.2);
+}
+
+.p-radio {
+    width: 28px;
+    height: 28px;
+    border: 2px solid #edf2f7;
+    border-radius: 50%;
+    position: relative;
+    transition: all 0.4s;
+    background: #f7fafc;
+}
+
+.active .p-radio {
+    border-color: var(--primary);
+    background: var(--primary);
+}
+
+.p-icon {
+    font-size: 32px;
+    background: #f8fafc;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 24px;
+    transition: all 0.4s;
+}
+
+.active .p-icon {
+    background: rgba(0, 184, 148, 0.1);
+    transform: scale(1.1);
+}
+
+.p-info strong {
+    font-size: 1.25rem;
+    color: #1a202c;
+    display: block;
+    font-weight: 800;
+}
+
+.p-info p {
+    font-size: 14px;
+    color: #718096;
+}
+
+.payment-header-row {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.p-info {
+    flex: 1;
+    text-align: left;
+}
+
+.payment-details-expand {
+    width: 100%;
+    margin-top: 25px;
+    padding-top: 25px;
+    border-top: 1px dashed #edf2f7;
+    text-align: left;
+}
+
+.payment-details-expand label {
+    display: block;
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: var(--primary);
+    margin-bottom: 8px;
+}
+
+.checkout-mini-input {
+    width: 100%;
+    padding: 14px 20px;
+    border: 2px solid #edf2f7;
+    border-radius: 12px;
+    background: #f8fafc;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.checkout-mini-input:focus {
+    border-color: var(--primary);
+    background: white;
+    outline: none;
+}
+
+.card-input-box {
+    margin-bottom: 15px;
+    padding: 16px;
+    border: 2px solid #edf2f7;
+    border-radius: 12px;
+    background: #f8fafc;
+    transition: all 0.3s;
+}
+
+.card-input-box:focus-within {
+    border-color: var(--primary);
+    background: white;
+    box-shadow: 0 4px 12px rgba(0, 184, 148, 0.1);
+}
+
+.card-placeholder-info {
+    font-size: 14px;
+    color: #4a5568;
+    background: #f7fafc;
+    padding: 15px;
+    border-radius: 12px;
+    border-left: 4px solid var(--primary);
+}
+
+.animate-slide-down {
+    animation: slideDown 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* === ORDER OVERVIEW SIDEBAR === */
+.order-summary {
+    padding: 45px;
+    position: sticky;
+    top: 120px;
+}
+
+.order-summary h3 {
+    font-size: 1.8rem;
+    font-weight: 900;
+    margin-bottom: 30px;
+    color: #1a202c;
+}
+
+.mini-cart {
+    max-height: 400px;
+    overflow-y: auto;
+    margin-bottom: 30px;
+}
+
+.mini-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    border-radius: 20px;
+    transition: all 0.3s;
+}
+
+.mini-item:hover {
+    background: #f7fafc;
+}
+
+.mini-img {
+    width: 80px;
+    height: 80px;
+    background: white;
+    border: 1px solid #edf2f7;
+    border-radius: 18px;
+    padding: 8px;
+    flex-shrink: 0;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.03);
+}
+
+.mini-info strong {
+    font-size: 16px;
+    font-weight: 800;
+    color: #2d3748;
+}
+
+.mini-info p {
+    font-size: 14px;
+    color: #718096;
+    margin-top: 4px;
+}
+
+.summary-details {
+    border-top: 2px dashed #edf2f7;
+    padding-top: 30px;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    color: #4a5568;
+    font-weight: 600;
+}
+
+.total-row {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+    padding: 25px 0;
+    border-top: 2px solid #1a202c;
+    font-size: 2rem;
+    font-weight: 900;
+    color: #1a202c;
+}
+
+.place-order-btn {
+    width: 100%;
+    margin-top: 20px;
+    padding: 24px;
+    font-size: 1.2rem;
+    font-weight: 800;
+    border-radius: 20px;
+    background: var(--majestic-grad);
+    box-shadow: 0 15px 30px -10px rgba(0, 184, 148, 0.4);
+}
+
+.place-order-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 20px 40px -12px rgba(0, 184, 148, 0.5);
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 1100px) {
+    .checkout-container {
+        grid-template-columns: 1fr;
+    }
+
+    .order-summary {
+        position: static;
+    }
+}
+
+@media (max-width: 768px) {
+    .section-header h1 {
+        font-size: 2.8rem;
+    }
+
+    .form-grid,
+    .payment-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .shipping-form {
+        padding: 30px;
+    }
+}
+
+.animate-fade {
+    animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
