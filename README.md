@@ -14,7 +14,7 @@ cd backend
 npm install
 # Create .env file (see Configuration section below)
 node seedGeneral.js # Initialize DB with majestic demo data
-npm start
+npm run dev
 ```
 
 ### 3. Frontend Setup
@@ -31,8 +31,7 @@ npm start
 | Role | Email | Password |
 | :--- | :--- | :--- |
 | **Admin** | `admin@pharmacy.rw` | `Admin123!` |
-| **Seller** | `central@pharmacy.rw` | `Pharmacist123!` |
-| **Customer** | `patient@example.com` | `Patient123!` |
+
 
 > [!IMPORTANT]
 > All logins (except Google OAuth) trigger a **2FA OTP Verification** sent to the registered email.
@@ -96,3 +95,4 @@ STRIPE_SECRET_KEY=your_stripe_test_secret_key
 
 ## 📄 License
 Project developed for specialized Full-Stack Pharmaceutical E-Commerce Assignment.
+Marie Feza all rights reserved 
